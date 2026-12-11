@@ -31,12 +31,12 @@
         com.layerware/hugsql-adapter-next-jdbc {:mvn/version "0.5.3"}
 
         ;; Misc
-        org.springframework.security/spring-security-crypto {:mvn/version "5.8.2"}}
- :aliases {:uberdeps {:replace-deps {uberdeps/uberdeps {:mvn/version "1.1.2"}}
+        org.springframework.security/spring-security-crypto {:mvn/version "7.2.0"}}
+ :aliases {:uberdeps {:replace-deps {uberdeps/uberdeps {:mvn/version "1.5.0"}}
                       :replace-paths []
                       :main-opts ["-m" "uberdeps.uberjar"]}
            :clj-kondo
-           {:replace-deps {clj-kondo/clj-kondo {:mvn/version "2026.04.15"}}
+           {:replace-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.07"}}
             :main-opts ["-m" "clj-kondo.main"]}
            :dev {:extra-paths ["backend/test" "backend/dev"]
                  :extra-deps {org.clojure/tools.namespace {:mvn/version "1.5.1"}
